@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Order from DAYANFIT</title>
+    <meta name="description" content="Order DAYANFIT gym clothing">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Order DAYANFIT Products</h1>
+
+    <nav>
+        <a href="index.html">Home</a> |
+        <a href="gallery.html">Gallery</a> |
+        <a href="contact.html">Order</a>
+    </nav>
+</header>
+
+<main>
+
+<section>
+    <h2>Order Form</h2>
+
+    <form id="order-form">
+
+        <label for="fullname">Full Name:</label><br>
+        <input type="text" id="fullname" name="fullname" required><br><br>
+
+        <label for="phone">Phone Number:</label><br>
+        <input type="tel" id="phone" name="phone" required><br><br>
+
+        <label for="product">Select Product:</label><br>
+        <select id="product" name="product">
+            <option value="Gym T-Shirt">Gym T-Shirt</option>
+            <option value="Training Shorts">Training Shorts</option>
+            <option value="Gym Hoodie">Gym Hoodie</option>
+            <option value="Training Shoes">Training Shoes</option>
+            <option value="Gym Cap">Gym Cap</option>
+        </select><br><br>
+
+        <label for="color">Color:</label><br>
+        <select id="color" name="color">
+            <option>Black</option>
+            <option>White</option>
+            <option>Grey</option>
+            <option>Navy</option>
+            <option>Red</option>
+        </select><br><br>
+
+        <label for="size">Size:</label><br>
+        <select id="size" name="size">
+            <option>S</option>
+            <option>M</option>
+            <option>L</option>
+            <option>XL</option>
+        </select><br><br>
+
+      
+        <label for="note">Additional Notes:</label><br>
+        <textarea id="note" name="note" rows="4" cols="40"></textarea><br><br>
+
+        <input type="submit" value="Submit Order">
+
+    </form>
+</section>
+
+<section id="order-log-section">
+    <h3>Order Log</h3>
+    <div>
+        <button id="open-order-log">View Order Log</button>
+    </div>
+    <div id="order-log" style="display:none;">No orders yet.</div>
+</section>
+
+<!-- Modal for order log -->
+<div id="order-log-modal" class="modal" aria-hidden="true">
+    <div class="modal-overlay" id="order-log-overlay"></div>
+    <div class="modal-content" role="dialog" aria-modal="true">
+        <button id="close-order-log" class="modal-close">×</button>
+        <h3>Order Log</h3>
+        <div id="order-log-modal-body">No orders yet.</div>
+    </div>
+</div>
+ 
+</main>
+
+<footer>
+    <p>Contact: dayanfit@gmail.com</p>
+    <p>&copy; 2026 DAYANFIT</p>
+</footer>
+
+<script src="script.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,114 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #000;
+    color: #fff;
+    line-height: 1.6;
+}
+
+header {
+    text-align: center;
+    padding: 30px;
+    border-bottom: 1px solid #fff;
+}
+
+h1, h2, h3 {
+    text-transform: uppercase;
+    letter-spacing: 3px;
+}
+
+nav {
+    margin-top: 15px;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 12px;
+    letter-spacing: 2px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+main {
+    max-width: 1100px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+section {
+    margin: 60px 0;
+}
+
+article {
+    border: 1px solid #fff;
+    padding: 20px;
+    margin-bottom: 25px;
+    transition: transform 0.2s;
+}
+
+article:hover {
+    transform: scale(1.02);
+}
+
+img {
+    width: 100%;
+    margin-top: 10px;
+}
+
+form {
+    max-width: 400px;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 8px;
+    background: #000;
+    color: #fff;
+    border: 1px solid #fff;
+}
+
+input[type="submit"] {
+    margin-top: 15px;
+    cursor: pointer;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+input[type="submit"]:hover {
+    background: #fff;
+    color: #000;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    border-top: 1px solid #fff;
+}
+
+@media (min-width: 768px) {
+    section {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 25px;
+    }
+}
+
+/* Modal styles for order log */
+.modal { display: none; position: fixed; inset: 0; align-items: center; justify-content: center; z-index: 1000; }
+.modal.show { display: flex; }
+.modal-overlay { position: absolute; inset: 0; background: rgba(0,0,0,0.7); }
+.modal-content { position: relative; background: #111; color: #fff; padding: 20px; max-width: 700px; width: 90%; border: 1px solid #fff; border-radius: 6px; z-index: 1001; }
+.modal-close { position: absolute; top: 8px; right: 10px; background: transparent; border: none; color: #fff; font-size: 24px; cursor: pointer; }
+#open-order-log { padding: 10px 14px; background: transparent; color: #fff; border: 1px solid #fff; cursor: pointer; }
+#open-order-log:hover { background: #fff; color: #000; }
+.order-entry { margin-bottom: 12px; }
